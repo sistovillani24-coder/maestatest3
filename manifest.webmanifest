@@ -1,0 +1,23 @@
+{
+  "name": "Maestà Gioielli",
+  "short_name": "Maestà",
+  "description": "Gioielleria e oggettistica a Pietramelara (CE), Via della Libertà 134.",
+  "lang": "it",
+  "start_url": "/maestatest3/",
+  "scope": "/maestatest3/",
+  "display": "standalone",
+  "background_color": "#0a0908",
+  "theme_color": "#0a0908",
+  "icons": [
+    {
+      "src": "/maestatest3/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/maestatest3/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
