@@ -1,0 +1,8 @@
+:HL["/maestatest3/_next/static/chunks/3mzeljemt48g-.css","style"]
+:HL["/maestatest3/_next/static/media/276892ff34e7cafa-s.p.1ogtf6tg8icsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/maestatest3/_next/static/media/6decf080ac0fe86e-s.p.2w3txg6h1zf21.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/maestatest3/_next/static/media/b8dfa3d21eb22018-s.p.3lxpqujs87tck.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"categoria","t":"d","k":"oggetti-casa","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"gioielli","h":262240,"c":"$Q2"}]]
+0:{"b":"O1l-dTvcvGcKXTViXz_5D","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

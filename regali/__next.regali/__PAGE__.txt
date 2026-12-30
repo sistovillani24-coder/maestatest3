@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/maestatest3/_next/static/chunks/1-o-35t1xymks.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:I[54898,["$2"],"Passaggio"]
+c:"/maestatest3/_next/static/chunks/049c61msc0as6.js"
+d:"/maestatest3/_next/static/chunks/1ybg4jhf25j79.js"
+e:I[5320,["$2","$c","$d"],"Pagina"]
+f:I[37826,["$2","$c","$d"],"Testo"]
+10:I[12743,["$2","$c","$d"],"TrovaRegalo"]
+11:I[37826,["$2","$c","$d"],"Dubbi"]
+12:I[97367,["$2"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$2"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2"],"$18"]
+:HL["/maestatest3/_next/static/chunks/3mzeljemt48g-.css","style"]
+7:X
+a:X
+a:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Le",null,{"qui":"/regali/","children":[["$","section",null,{"className":"apertura regali","data-tinta":"crema","children":[["$","div",null,{"children":[["$","h1",null,{"children":["$","$Lf",null,{"k":"regali_titolo"}]}],["$","p",null,{"children":["$","$Lf",null,{"k":"regali_testo"}]}],["$","$L10",null,{}]]}],["$","div",null,{"children":["$","div",null,{"className":"spazio","data-scena":"pagina","data-pezzo":"cornice","children":["$","svg",null,{"viewBox":"0 0 200 200","fill":"none","stroke":"currentColor","strokeWidth":"2.5","strokeLinejoin":"round","strokeLinecap":"round","aria-hidden":"true","children":[["$","path",null,{"d":"M44 74h112v96H44zM38 52h124v22H38zM100 52v118"}],["$","path",null,{"d":"M100 52c-34 0-40-30-22-30 14 0 22 18 22 30zM100 52c34 0 40-30 22-30-14 0-22 18-22 30z"}]]}]}]}]]}],["$","section",null,{"className":"dubbi","data-tinta":"notte","children":[["$","h2",null,{"children":["$","$Lf",null,{"k":"dubbi_titolo"}]}],["$","$L11",null,{}]]}]]}],[["$","script","script-0",{"src":"/maestatest3/_next/static/chunks/049c61msc0as6.js","async":true}],["$","script","script-1",{"src":"/maestatest3/_next/static/chunks/1ybg4jhf25j79.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$7"}}]]
+8:[["children",{"s":"regali","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/maestatest3/_next/static/chunks/3mzeljemt48g-.css","precedence":"next"}],["$","script","script-0",{"src":"/maestatest3/_next/static/chunks/1-o-35t1xymks.js","async":true}]],["$","html",null,{"lang":"it","className":"_2bvvIG_variable I9kiMW_variable mDn5sa_variable","children":["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L5",null,{}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0a0908"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Idee regalo a Pietramelara | Maestà Gioielli"}],["$","meta","1",{"name":"description","content":"Dicci per chi è il regalo e per quale occasione: prepariamo il messaggio WhatsApp per Maestà Gioielli, a Pietramelara."}],["$","link","2",{"rel":"canonical","href":"https://maestagioielli.it/regali/"}],["$","meta","3",{"property":"og:title","content":"Idee regalo a Pietramelara | Maestà Gioielli"}],["$","meta","4",{"property":"og:description","content":"Dicci per chi è il regalo e per quale occasione: prepariamo il messaggio WhatsApp per Maestà Gioielli, a Pietramelara."}],["$","meta","5",{"property":"og:site_name","content":"Maestà Gioielli"}],["$","meta","6",{"property":"og:locale","content":"it_IT"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Idee regalo a Pietramelara | Maestà Gioielli"}],["$","meta","10",{"name":"twitter:description","content":"Dicci per chi è il regalo e per quale occasione: prepariamo il messaggio WhatsApp per Maestà Gioielli, a Pietramelara."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$7"}},"u":"$@1b","b":"O1l-dTvcvGcKXTViXz_5D"}
+14:null
+7:300
+1b:true
+7:C
+9:"$undefined"
+6:"$undefined"
+1a:"$undefined"
+15:"$undefined"
