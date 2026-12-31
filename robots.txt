@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://maestagioielli.it/sitemap.xml
